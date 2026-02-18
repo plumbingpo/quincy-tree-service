@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quincytreeguys.com/sitemap.xml
